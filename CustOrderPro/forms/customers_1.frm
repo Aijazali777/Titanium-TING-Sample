@@ -1,0 +1,15 @@
+{
+    "customProperties":{
+        "formComponent":false,
+        "layout":{
+            "responsive":true
+        }
+    },
+    "dataSource":"db:/example_data/customers",
+    "encapsulation":108,
+    "name":"customers_1",
+    "navigatorID":"-1",
+    "showInMenu":true,
+    "typeid":3,
+    "uuid":"55376596-4E8B-4815-84D4-3678A028F319"
+}

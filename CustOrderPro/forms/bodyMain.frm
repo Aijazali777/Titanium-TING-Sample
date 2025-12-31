@@ -1,0 +1,37 @@
+{
+    "customProperties":{
+        "formComponent":false,
+        "useCssPosition":true
+    },
+    "encapsulation":108,
+    "items":[
+        {
+            "height":480,
+            "partType":5,
+            "typeid":19,
+            "uuid":"6BF226DB-753E-4A28-9242-412EFE332069"
+        },
+        {
+            "cssPosition":"0,0,0,0,200,100",
+            "json":{
+                "cssPosition":{
+                    "bottom":"0",
+                    "height":"100",
+                    "left":"0",
+                    "right":"0",
+                    "top":"0",
+                    "width":"200"
+                }
+            },
+            "name":"tabpanel_1",
+            "typeName":"bootstrapcomponents-tabpanel",
+            "typeid":47,
+            "uuid":"7BCA7B6D-A0AC-4A80-9937-21AFF6A38438"
+        }
+    ],
+    "name":"bodyMain",
+    "navigatorID":"-1",
+    "showInMenu":true,
+    "typeid":3,
+    "uuid":"712AD0BD-6178-429D-83B3-29C1BF7B6F19"
+}

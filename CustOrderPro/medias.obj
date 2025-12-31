@@ -1,0 +1,37 @@
+[
+{
+    "encapsulation":0,
+    "mimeType":"text/css",
+    "name":"CustOrderPro.less",
+    "typeid":37,
+    "uuid":"FE3849FE-0339-462D-925A-36C12BFB1D06"
+},
+{
+    "encapsulation":0,
+    "mimeType":"text/css",
+    "name":"manifest.json",
+    "typeid":37,
+    "uuid":"99D1779D-2666-413A-B6F5-715E35BCC6A2"
+},
+{
+    "encapsulation":0,
+    "mimeType":"text/css",
+    "name":"solution_properties.less",
+    "typeid":37,
+    "uuid":"DE10691F-DBEA-4262-BBBB-C0B8F5321BA3"
+},
+{
+    "encapsulation":0,
+    "mimeType":"text/css",
+    "name":"variants.json",
+    "typeid":37,
+    "uuid":"9FF7685F-AB47-4BE0-85FD-7C4A2B84382E"
+},
+{
+    "encapsulation":0,
+    "mimeType":"text/css",
+    "name":"webapp144.png",
+    "typeid":37,
+    "uuid":"41ECBC54-A4D5-4AD7-A469-45B054897686"
+}
+]

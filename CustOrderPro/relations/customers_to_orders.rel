@@ -1,0 +1,17 @@
+{
+    "allowCreationRelatedRecords":true,
+    "foreignDataSource":"db:/example_data/orders",
+    "items":[
+        {
+            "foreignColumnName":"customerid",
+            "primaryDataProviderID":"customerid",
+            "typeid":23,
+            "uuid":"86FFB1C0-1663-4D1C-A266-4E4A23700B12"
+        }
+    ],
+    "joinType":1,
+    "name":"customers_to_orders",
+    "primaryDataSource":"db:/example_data/customers",
+    "typeid":22,
+    "uuid":"41091629-BA3C-4F7A-B98E-2CBD5727CEED"
+}
