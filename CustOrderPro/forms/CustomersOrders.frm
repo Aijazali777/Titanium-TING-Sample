@@ -7,23 +7,52 @@
     "encapsulation":108,
     "items":[
         {
+            "cssPosition":"303,0,-1,0,600,302",
+            "json":{
+                "cssPosition":{
+                    "bottom":"-1",
+                    "height":"302",
+                    "left":"0",
+                    "right":"0",
+                    "top":"303",
+                    "width":"600"
+                },
+                "divLocation":0.55,
+                "pane1":{
+                    "containsFormId":"5C575D7F-BA52-4A90-AAA9-1F5CF03C1EE8",
+                    "relationName":"customers_to_orders",
+                    "svyUUID":"E114022F-5F0F-4729-B5D0-FDC351941F70"
+                },
+                "pane2":{
+                    "containsFormId":"950C71A6-CD9F-43AE-97DC-2C93DAAD70BF",
+                    "relationName":"customers_to_orders.orders_to_order_details",
+                    "svyUUID":"2B976126-83E3-4A79-BB62-B6853A02D588"
+                }
+            },
+            "name":"splitpane_25",
+            "typeName":"servoyextra-splitpane",
+            "typeid":47,
+            "uuid":"75FFCAA7-D348-431E-B2DF-1767533AB0CF"
+        },
+        {
             "height":480,
             "partType":5,
             "typeid":19,
             "uuid":"941E8270-5ED2-4574-B111-1AEF148D53B1"
         },
         {
-            "cssPosition":"0,0,-1,0,200,500",
+            "cssPosition":"0,0,-1,0,200,298",
             "json":{
                 "cssPosition":{
                     "bottom":"-1",
-                    "height":"500",
+                    "height":"298",
                     "left":"0",
                     "right":"0",
                     "top":"0",
                     "width":"200"
                 },
-                "height":"450",
+                "height":"200",
+                "styleClass":"border",
                 "tabs":[
                     {
                         "containedForm":"DA42A279-285B-4B35-A7D9-7B31813F3B6E",
@@ -32,38 +61,16 @@
                 ]
             },
             "name":"tabpanel_7",
+            "styleClass":"border",
             "typeName":"bootstrapcomponents-tabpanel",
             "typeid":47,
             "uuid":"9B0A9172-7F22-43B9-B926-6879822C53D2"
-        },
-        {
-            "cssPosition":"351,0,0,0,200,400",
-            "json":{
-                "cssPosition":{
-                    "bottom":"0",
-                    "height":"400",
-                    "left":"0",
-                    "right":"0",
-                    "top":"351",
-                    "width":"200"
-                },
-                "height":"350",
-                "tabs":[
-                    {
-                        "containedForm":"5C575D7F-BA52-4A90-AAA9-1F5CF03C1EE8",
-                        "svyUUID":"E3224D7C-A861-4C7B-A99C-575D33DF0E7F"
-                    }
-                ]
-            },
-            "name":"tabpanel_7c",
-            "typeName":"bootstrapcomponents-tabpanel",
-            "typeid":47,
-            "uuid":"AC18B1F9-85CA-43A4-A7A9-81F165F28DAF"
         }
     ],
     "name":"CustomersOrders",
     "navigatorID":"-1",
     "onRecordSelectionMethodID":"-1",
+    "onShowMethodID":"DE5DA955-9B51-442D-88E6-27282F14A40A",
     "scrollbars":4,
     "showInMenu":true,
     "typeid":3,

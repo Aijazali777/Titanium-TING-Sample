@@ -47,7 +47,7 @@ function onCellClick(foundsetindex, columnindex, record, event, dataTarget) {
  * @properties={typeid:24,uuid:"EDEF5905-D25A-4A2B-9FF8-8A7204BFD60D"}
  */
 function onShow(firstShow, event) {
-	var vFs = foundset.getSelectedRecord();
+	var vFs = foundset.getSelectedRecord();//.getSelectedRecord();
 	if(vFs && vFs.customerid)
 	{
 		forms.Orders.loadFoundset(vFs.customerid);

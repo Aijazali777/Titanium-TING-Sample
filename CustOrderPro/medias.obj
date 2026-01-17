@@ -8,6 +8,41 @@
 },
 {
     "encapsulation":0,
+    "mimeType":"image/png",
+    "name":"logo.png",
+    "typeid":37,
+    "uuid":"8BCB95D6-090C-4677-8642-DDFEBCD8D25F"
+},
+{
+    "encapsulation":0,
+    "mimeType":"image/png",
+    "name":"logo_1.png",
+    "typeid":37,
+    "uuid":"E71631F2-D075-4211-AA14-03F45AB92058"
+},
+{
+    "encapsulation":0,
+    "mimeType":"image/png",
+    "name":"logo_2.png",
+    "typeid":37,
+    "uuid":"0A52BD50-2E0F-414E-8D2B-1F4CEE758B9F"
+},
+{
+    "encapsulation":0,
+    "mimeType":"image/png",
+    "name":"logo_CustOrder.png",
+    "typeid":37,
+    "uuid":"F5B326D4-AB42-414B-AC86-A25019BE12E6"
+},
+{
+    "encapsulation":0,
+    "mimeType":"image/png",
+    "name":"logo_CustOrder_1.png",
+    "typeid":37,
+    "uuid":"AF86FEE8-ACC1-438E-A13C-7EC2119CE35D"
+},
+{
+    "encapsulation":0,
     "mimeType":"text/css",
     "name":"manifest.json",
     "typeid":37,

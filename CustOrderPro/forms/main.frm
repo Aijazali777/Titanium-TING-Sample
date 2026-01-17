@@ -6,10 +6,38 @@
     "encapsulation":108,
     "items":[
         {
+            "cssPosition":"0,0,-1,0,589,40",
+            "json":{
+                "cssPosition":{
+                    "bottom":"-1",
+                    "height":"40",
+                    "left":"0",
+                    "right":"0",
+                    "top":"0",
+                    "width":"589"
+                },
+                "styleClass":"default-align lbl_header_bg",
+                "text":""
+            },
+            "name":"label_1",
+            "styleClass":"default-align lbl_header_bg",
+            "typeName":"bootstrapcomponents-label",
+            "typeid":47,
+            "uuid":"49129338-7723-4183-AF9D-50B0E0C19882"
+        },
+        {
             "height":480,
             "partType":5,
             "typeid":19,
             "uuid":"4C6F2E84-5057-4DA8-9BC8-C0811A970832"
+        },
+        {
+            "cssPosition":"1,-1,-1,1,45,39",
+            "imageMediaID":"F5B326D4-AB42-414B-AC86-A25019BE12E6",
+            "mediaOptions":14,
+            "transparent":true,
+            "typeid":7,
+            "uuid":"DB0ACEE8-683F-4D2F-8D09-B5F7D48C7AF0"
         },
         {
             "cssPosition":"40,0,0,0,-1,-1",
@@ -22,7 +50,13 @@
                     "right":"0",
                     "top":"40",
                     "width":"-1"
-                }
+                },
+                "onMenuItemCollapsed":null,
+                "onMenuItemExpanded":null,
+                "onMenuItemSelected":"5E8F4913-7804-48D9-B27A-4904AA35B068",
+                "onOpenToggled":null,
+                "sidenavWidth":200,
+                "slideAnimation":"collapse-menu-nohover"
             },
             "name":"sidenav_2",
             "typeName":"servoyextra-sidenav",

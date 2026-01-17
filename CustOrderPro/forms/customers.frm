@@ -7,7 +7,7 @@
     "encapsulation":108,
     "items":[
         {
-            "cssPosition":"5,5,4,4,467,64",
+            "cssPosition":"5,5,-1,4,467,284",
             "json":{
                 "columns":[
                     {
@@ -18,10 +18,8 @@
                         "svyUUID":"F56EADCF-B097-482B-B74D-7131D8F8569F"
                     },
                     {
-                        "dataprovider":"address",
-                        "id":"address",
-                        "styleClassDataprovider":null,
-                        "svyUUID":"9040CF2D-E618-42ED-B6C3-D058B5924451"
+                        "dataprovider":"companyname",
+                        "svyUUID":"F31652E0-26F4-4FA4-AF41-3A044992CEFA"
                     },
                     {
                         "dataprovider":"contactname",
@@ -30,15 +28,33 @@
                         "svyUUID":"4149E62D-6017-4F3A-AD78-FD88469333D9"
                     },
                     {
-                        "dataprovider":"contacttitle",
+                        "dataprovider":"phone",
+                        "svyUUID":"5FB350F2-05B2-4B12-8DB3-9A3D940C824B"
+                    },
+                    {
+                        "dataprovider":"address",
+                        "id":"address",
+                        "styleClassDataprovider":null,
+                        "svyUUID":"9040CF2D-E618-42ED-B6C3-D058B5924451"
+                    },
+                    {
+                        "dataprovider":"postalcode",
+                        "svyUUID":"9F3ADD48-7E37-4A23-B408-88CACB61CE1D"
+                    },
+                    {
+                        "dataprovider":"city",
                         "id":"contacttitle",
                         "styleClassDataprovider":null,
                         "svyUUID":"75C29F6A-D1C3-46EB-8D42-99DC2CE76B69"
+                    },
+                    {
+                        "dataprovider":"country",
+                        "svyUUID":"19212F1D-99DD-4DF1-9F53-2C846854B9B0"
                     }
                 ],
                 "cssPosition":{
-                    "bottom":"4",
-                    "height":"64",
+                    "bottom":"-1",
+                    "height":"284",
                     "left":"4",
                     "right":"5",
                     "top":"5",
@@ -56,7 +72,7 @@
             "uuid":"E2A33596-0A16-487A-BB0C-11879CB6EB60"
         },
         {
-            "height":215,
+            "height":292,
             "partType":5,
             "typeid":19,
             "uuid":"F193B6EF-2688-42CC-8321-9B3245DAE1EC"
@@ -66,7 +82,7 @@
     "navigatorID":"-1",
     "onRecordSelectionMethodID":"-1",
     "onShowMethodID":"EDEF5905-D25A-4A2B-9FF8-8A7204BFD60D",
-    "scrollbars":4,
+    "scrollbars":36,
     "showInMenu":true,
     "typeid":3,
     "uuid":"DA42A279-285B-4B35-A7D9-7B31813F3B6E"

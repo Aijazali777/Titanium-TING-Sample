@@ -7,75 +7,142 @@
     "encapsulation":100,
     "items":[
         {
-            "cssPosition":"6,5,5,5,630,159",
+            "cssPosition":"0,5,4,5,630,166",
             "json":{
                 "columns":[
                     {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
                         "dataprovider":"orderid",
+                        "enableToolPanel":false,
+                        "headerTitle":"#",
                         "id":"orderid",
+                        "maxWidth":80,
+                        "minWidth":80,
                         "styleClassDataprovider":null,
                         "svyUUID":"E411C505-46FB-4524-95EF-28F446050B60"
                     },
                     {
-                        "dataprovider":"customerid",
-                        "id":"customerid",
-                        "styleClassDataprovider":null,
-                        "svyUUID":"0ACE2835-F1C5-4070-9812-B4FFD4436DDA"
-                    },
-                    {
-                        "dataprovider":"customerid",
-                        "id":"customerid4",
-                        "styleClassDataprovider":null,
-                        "svyUUID":"B9A8E3D7-FD2B-418E-8149-83050DC11BF1"
-                    },
-                    {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
                         "dataprovider":"orderdate",
+                        "enableRowGroup":false,
+                        "enableToolPanel":false,
+                        "format":"MM/dd/yyyy",
+                        "headerTitle":"Date",
                         "id":"orderdate",
+                        "maxWidth":110,
+                        "minWidth":110,
                         "styleClassDataprovider":null,
                         "svyUUID":"9612A091-BBA1-4E52-98D9-9E91B4D64A08"
                     },
                     {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
+                        "dataprovider":"requireddate",
+                        "enableRowGroup":false,
+                        "enableToolPanel":false,
+                        "format":"MM/dd/yyyy",
+                        "headerTitle":"Req'd Date",
+                        "maxWidth":130,
+                        "minWidth":130,
+                        "svyUUID":"40B29257-7CF4-4DCD-A819-73AFE97BC381"
+                    },
+                    {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
+                        "dataprovider":"shipname",
+                        "enableToolPanel":false,
+                        "headerTitle":"Ship",
+                        "maxWidth":150,
+                        "minWidth":150,
+                        "svyUUID":"61C9BE5C-C558-4099-BAD4-C863C27D1A44"
+                    },
+                    {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
+                        "dataprovider":"shipaddress",
+                        "enableToolPanel":false,
+                        "headerTitle":"Address",
+                        "maxWidth":200,
+                        "minWidth":150,
+                        "svyUUID":"B6A8C845-0775-4CEE-BF05-C64009ADAE0D"
+                    },
+                    {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
                         "dataprovider":"shipcity",
+                        "enableToolPanel":false,
+                        "headerTitle":"City",
                         "id":"shipcity",
+                        "maxWidth":120,
+                        "minWidth":100,
                         "styleClassDataprovider":null,
                         "svyUUID":"937F1D59-7E3B-465A-AF0A-69F6666267C3"
                     },
                     {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
                         "dataprovider":"shipcountry",
+                        "enableToolPanel":false,
+                        "headerTitle":"Country",
                         "id":"shipcountry",
+                        "maxWidth":120,
+                        "minWidth":100,
                         "styleClassDataprovider":null,
                         "svyUUID":"BEF9D844-B263-4B5D-8708-28421A65E844"
                     },
                     {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
+                        "enableToolPanel":false,
                         "id":"id7",
+                        "maxWidth":30,
+                        "minWidth":30,
                         "styleClass":"fa fa-pencil",
                         "svyUUID":"22D54918-1C79-45B0-99E9-254379C03AD2"
                     },
                     {
+                        "columnDef":{
+                            "suppressHeaderMenuButton":"true"
+                        },
+                        "enableToolPanel":false,
                         "id":"id8",
+                        "maxWidth":30,
+                        "minWidth":30,
                         "styleClass":"fa fa-trash",
                         "svyUUID":"0B61D6CF-A0E3-415A-ADF8-41D405D76700"
                     }
                 ],
                 "cssPosition":{
-                    "bottom":"5",
-                    "height":"159",
+                    "bottom":"4",
+                    "height":"166",
                     "left":"5",
                     "right":"5",
-                    "top":"6",
+                    "top":"0",
                     "width":"630"
                 },
                 "gridOptions":{
                     "sideBar":"false"
-                }
+                },
+                "styleClass":"ag-theme-alpine align-left"
             },
             "name":"datagrid_10",
+            "styleClass":"ag-theme-alpine align-left",
             "typeName":"aggrid-groupingtable",
             "typeid":47,
             "uuid":"52C2711F-301A-4B9A-860F-AC1D6F4A598D"
         },
         {
-            "height":170,
+            "height":183,
             "partType":5,
             "typeid":19,
             "uuid":"5751CD80-D21A-472F-87BF-ACC2887FCCD7"
@@ -83,7 +150,7 @@
     ],
     "name":"Orders",
     "navigatorID":"-1",
-    "scrollbars":4,
+    "scrollbars":36,
     "showInMenu":true,
     "typeid":3,
     "uuid":"5C575D7F-BA52-4A90-AAA9-1F5CF03C1EE8"

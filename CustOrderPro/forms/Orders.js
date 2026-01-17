@@ -5,9 +5,9 @@
  */
 function loadFoundset(vCustomerId)
 {
-	var  vSql = "Select orderid From orders where customerid = ?";
-	var vDsOrders = databaseManager.getDataSetByQuery("example_data", vSql, [vCustomerId],-1);
-	foundset.loadRecords(vDsOrders);
+//	var  vSql = "Select orderid From orders where customerid = ?";
+	//var vDsOrders = databaseManager.getDataSetByQuery("example_data", vSql, [vCustomerId],-1);
+	//foundset.loadRecords(vDsOrders);
 }
 
 /**
@@ -15,5 +15,5 @@ function loadFoundset(vCustomerId)
  */
 function clearFoundset()
 {
-	foundset.clear();
+	//foundset.clear();
 }
